@@ -18,7 +18,7 @@ I am a Boya Young Fellow and Professor of Economics at the National School of De
 
 
 
-[CV](https://huangweipku.com/cv/) &nbsp;&nbsp;&nbsp;&nbsp; 
+[CV](https://huangweipku.cn/cv/) &nbsp;&nbsp;&nbsp;&nbsp; 
 [Google Scholar](https://scholar.google.com/citations?hl=en&user=RSgXX2oAAAAJ) 
 
 
