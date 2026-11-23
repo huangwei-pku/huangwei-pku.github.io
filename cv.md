@@ -72,6 +72,7 @@ sidebar_sort_order: 2
 
 
 ### 奖项与荣誉 / Honors and Awards  
+- 2026 Peking University Outstanding Individual Award for Think Tank Achievements / 北京大学智库成果优秀个人
 
 - 2026 Peking University Teaching Excellence Award / 北京大学教学优秀奖  
 
