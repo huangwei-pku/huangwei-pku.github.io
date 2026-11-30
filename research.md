@@ -104,7 +104,6 @@ sidebar_sort_order: 3
 
 
 ### Book Chapters / 学术专著 
-- 黄炜、张川川：《社会养老金的力量：中国新型农村养老保险计划的证据》，载：李实等主编《人的发展经济学研究（第一辑）：促进人的全面发展》，参编章节，中国财富出版社，2025，页码483–504。(学术专著)
 
 - Holzer, Harry J., and **Wei Huang**. "Richard B. Freeman (1943–)." ***The Palgrave Companion to Harvard Economics.*** Cham: Springer International Publishing, 2024. 731-754.
 
